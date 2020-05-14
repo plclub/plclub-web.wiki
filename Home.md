@@ -7,7 +7,7 @@ The *primary* contacts are as follows:
 | Person  | Primary Role |
 | ------------- | ------------- |
 | Harry Goldstein  | Blog editor |
-| Irene Yoon | Frontend design + misc |
+| Irene Yoon | PLClub mailing list |
 | Lawrence Dunn | Haskell, git, deployment |
 
 ## How to submit a blog post
