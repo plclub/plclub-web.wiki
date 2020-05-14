@@ -1,5 +1,3 @@
-# Developer's Guide
-
 This page details information necessary to build, modify, and redeploy the website.
 
 ## Dependencies
