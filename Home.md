@@ -24,7 +24,7 @@ If you have a problem with the website, please feel free to file an [issue](http
 
 Depending on the nature of the issue, you may also want to email the editor or any combination of the primary contacts listed above.
 
-If you have a broader issue and feel a Github issue is too narrow, you may prefer to start a conversation on the Slack channel.
+If you have a broader issue and feel a Github issue is too narrow, you may prefer to start a conversation on the PL club Slack channel (*#website*).
 
 ## How do I ask questions or become involved?
 A good place to start would be the PL Club Slack *#website* channel. Contributions and suggestions welcome!
