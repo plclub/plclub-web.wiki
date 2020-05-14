@@ -10,3 +10,7 @@ The "old" PL club website was evidently launched around mid-2005 (the first arch
 The new website was launched on January 15th 2020.
 
 Around April 27th some people in the department started a conversation about launching a PL Club blog, although the general idea of producing content for public consumption pre-dates the new website by at least a couple months. The topic was discussed at the April 1st PL club meeting (conducted over video chat, given the pandemic), where it was decided to appoint a designated editor rotating perhaps once or twice annually, and the first editor was elected.
+
+## Migration
+
+To the extent the old website has been carried over to the new one, it may be found primarily in [old_site/](https://github.com/plclub/plclub-web/tree/master/old_site). A very significant amount of content was copied over, considering that much of the old site was static content and can be "grafted" onto the new one straightforwardly. It is expected that most, if not all, URLs from the old website (such as for old summer schools and conferences) should still function.
