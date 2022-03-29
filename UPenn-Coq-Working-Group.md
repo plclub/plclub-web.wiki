@@ -1,5 +1,5 @@
 
-Here live the materials for the 2022 Coq Working Group.
+Here live the materials for the 2022 UPenn Coq Working Group.
 
 ## Meetings
 
