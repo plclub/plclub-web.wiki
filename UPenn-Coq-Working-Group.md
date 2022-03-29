@@ -41,7 +41,7 @@ Here live the materials for the 2022 UPenn Coq Working Group.
 
 > The library is based on the paper `Coinduction All the Way Up` by Damien Pous (https://hal.archives-ouvertes.fr/hal-01259622).
 
-> Most of the material we will use has been initially written by Damien as well, and can be found on github (https://github.com/damien-pous/coinduction-examples)!
+> Most of the material we will use has been initially written by Damien as well, and can be found on github (https://github.com/damien-pous/coinduction-examples)! We will use modified versions of these files containing exercices to fill in.
 
 > Installation pre-requisites:
 > - `opam install coq-coinduction`
