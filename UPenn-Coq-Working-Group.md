@@ -44,13 +44,7 @@ Here live the materials for the 2022 UPenn Coq Working Group.
 > Most of the material we will use has been initially written by Damien as well, and can be found on github (https://github.com/damien-pous/coinduction-examples)! We will use modified versions of these files containing exercices to fill in.
 
 > Installation pre-requisites:
-> - `opam install coq-coinduction`
-> Support for 8.15 is not yet released on opam. If you want it, then:
-> `git clone git@github.com:damien-pous/coinduction.git`
-> `cd coinduction`
-> `git checkout v8.15`
-> `cd ..`
-> `opam pin coinduction`
+> - `opam install coq-coinduction` (Support for 8.15 is now available on opam as well)
 > - If we cover ccs, then additional useful dependencies:
 > `opam install coq-aac-tactics`
 > `opam install coq-relation-algebra`
