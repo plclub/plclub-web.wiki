@@ -63,3 +63,18 @@ Alumni should have their name, degree they received here, year of graduation, wh
 ### Recent publications
 
 The recent publications is built by running a Makefile in a temporary directory and then parsing the results with Pandoc. This is hacky but works surprisingly well.
+
+### Updating the site
+At least once a year, the following should be checked and updated if necessary:
+* list of current members and their information
+* newly graduated alumni and their relevant information (also remove their headshot from the headshot folder)
+* remove any dead links in the alumni section
+* remove any dead links or defunct references under "Keep in Touch" and "Related Groups at Penn"
+* the names of current maintainers in the README and in this wiki
+* the names of PLClub organizers in the PLClub tab
+
+The following should be updated as applicable:
+* Publications
+* Blog
+* PLClub time and location under "PLClub Discussion Group"
+* course numbers and links under "Courses"
