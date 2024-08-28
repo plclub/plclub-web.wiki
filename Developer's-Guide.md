@@ -54,11 +54,14 @@ on the remote machine (such as by saving them as "fix.sh" and running `ssh plclu
 
 Look under _meetings_
 
-### Adding a new person
+### Adding or updating a person
 
 Look under _people_. 
 Active members should have their name, (optional) website, tags (e.g. student, postdoc, faculty), email, and a headshot filename. The headshot itself should go in _img/people_.
+
 Alumni should have their name, degree they received here, year of graduation, where they are now, (optional) website, and the alum tag.
+Their email and headshot fields should be removed, and their headshot itself should be removed from _img/people_.
+If an alumni website is listed, it should ideally be a non-institutional one to avoid broken links.
 
 ### Recent publications
 
@@ -68,8 +71,6 @@ The recent publications is built by running a Makefile in a temporary directory 
 At least once a year, the following should be checked and updated if necessary:
 * list of current members and their information
 * newly graduated alumni and their relevant information.
-  * If an alumni website is listed, it should ideally be a non-institutional one to avoid broken links
-  * Alumni headshots should also be removed from img/people
 * remove any dead links in the alumni section
 * remove any dead links or defunct references under "Keep in Touch" and "Related Groups at Penn"
 * the names of current maintainers in the README and in this wiki
