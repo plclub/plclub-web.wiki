@@ -57,7 +57,7 @@ Look under _meetings_
 ### Adding a new person
 
 Look under _people_. 
-Active members should have their name, (optional) website, tags (e.g. student, postdoc, faculty), email, and a headshot filename. The headshot itself should go in img/people.
+Active members should have their name, (optional) website, tags (e.g. student, postdoc, faculty), email, and a headshot filename. The headshot itself should go in _img/people_.
 Alumni should have their name, degree they received here, year of graduation, where they are now, (optional) website, and the alum tag.
 
 ### Recent publications
