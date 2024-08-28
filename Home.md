@@ -7,12 +7,12 @@ The *primary* contacts are as follows:
 
 | Person  | Primary Role |
 | ------------- | ------------- |
-| Harry Goldstein  | Blog editor |
+| Cassia Torczon  | Content maintainer |
 | Lawrence Dunn | Haskell, git, deployment |
 
 
 ## How do I report an issue?
-If you have a problem with the website, please feel free to file an [issue](https://github.com/plclub/plclub-web/issues) on the Github repo. If there is an immediate technical problem (e.g. a webpage is missing) or some information is wrong (e.g. alumni status) please email Lawrence Dunn (dunnla@seas.upenn.edu).
+If you have a problem with the website, please feel free to file an [issue](https://github.com/plclub/plclub-web/issues) on the Github repo. If there is an immediate technical problem (e.g. a webpage is missing) please email Lawrence Dunn (dunnla@seas.upenn.edu). If some information is wrong (e.g. alumni status), please email Cassia Torczon (ctorczon@seas.upenn.edu).
 
 Depending on the nature of the issue, you may also want to email the editor or any combination of the primary contacts listed above.
 
