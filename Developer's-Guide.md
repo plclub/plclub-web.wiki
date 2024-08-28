@@ -67,7 +67,9 @@ The recent publications is built by running a Makefile in a temporary directory 
 ### Updating the site
 At least once a year, the following should be checked and updated if necessary:
 * list of current members and their information
-* newly graduated alumni and their relevant information (also remove their headshot from the headshot folder)
+* newly graduated alumni and their relevant information.
+* * If an alumni website is listed, it should ideally be a non-institutional one to avoid broken links.
+* * Alumni headshots should also be removed from img/people
 * remove any dead links in the alumni section
 * remove any dead links or defunct references under "Keep in Touch" and "Related Groups at Penn"
 * the names of current maintainers in the README and in this wiki
