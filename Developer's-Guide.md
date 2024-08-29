@@ -59,7 +59,7 @@ Look under _meetings_
 Look under _people_. 
 Active members should have their name, website if applicable (include full link with URL scheme), tags (e.g. student, postdoc, faculty), email, and a headshot filename. The headshot itself should go in _img/people_.
 
-Alumni should have their name, degree they received here, year of graduation, where they are now, (optional) website, and the alum tag.
+Alumni should have their name, degree they received here, year of graduation, where they are now, website if applicable, and the alum tag.
 Their email and headshot fields should be removed, and their headshot itself should be removed from _img/people_.
 If an alumni website is listed, it should ideally be a non-institutional one to avoid broken links.
 
