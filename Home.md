@@ -1,4 +1,4 @@
-# PL Club Website
+# PLClub Website
 
 Welcome to the plclub-web wiki! This wiki should answer all of your questions about website involvement, issues, history, and more. If you feel that something should be here but isn't, please feel free to file an [issue](https://github.com/plclub/plclub-web/issues) or submit a merge request.
 
