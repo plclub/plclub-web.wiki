@@ -34,7 +34,7 @@ Sometimes it is necessary to recompile everything from scratch. In this case run
 
 **After** building the site per the instructions above, you can deploy the site with
 
-	stack exec site deploy
+	stack exec site -- deploy
 	
 This presumes that you have access to the *plclub* account on Eniac (i.e., `ssh plclub@eniac` should work). This process will 
 
