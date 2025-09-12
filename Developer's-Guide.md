@@ -73,7 +73,7 @@ At least once a year, the following should be checked and updated if necessary:
 * newly graduated alumni and their relevant information.
 * remove any dead links in the alumni section
 * remove any dead links or defunct references under "Keep in Touch" and "Related Groups at Penn"
-* the names of current maintainers in the README and in this wiki
+* the names of current maintainers in the README
 * the names of PLClub organizers in the PLClub tab
 
 The following should be updated as applicable:
